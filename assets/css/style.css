@@ -328,6 +328,12 @@ html[lang="ja"] .playlist-count { font-family: var(--jp); }
   .filter-panel[data-filter-scope="art-grid"] .filters { flex-wrap: wrap; overflow: visible; margin: 0; padding: 0; gap: 6px; }
   .filter-panel[data-filter-scope="art-grid"] .chip { padding: 5px 10px; font-size: 11px; letter-spacing: .06em; }
   .cat-tile { aspect-ratio: 1 / 1; }
+  /* Top menu: all five buttons on one line, sized to fit, no side-scrolling */
+  .site-nav { overflow: visible; margin: 0; padding: 0; }
+  .site-nav ul { gap: 4px; justify-content: space-between; }
+  .site-nav li { flex: 1 1 auto; }
+  .site-nav .chip { width: 100%; justify-content: center; padding: 6px 7px; font-size: 10px; letter-spacing: .03em; }
+  html[lang="ja"] .site-nav .chip { letter-spacing: 0; padding: 6px 5px; }
 }
 
 /* motion preferences: the JS skips all animation too */
