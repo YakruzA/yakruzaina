@@ -2741,55 +2741,62 @@
     "source_version": "v01",
     "web": "assets/img/member/ina-01member-v01.webp",
     "section": "members/Ina",
-    "status": "selected",
-    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)"
+    "status": "live",
+    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)",
+    "live_since": "2026-12-04"
   },
   {
     "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website_01Member_SatirM_1x1-LogoOverlay-v01.png",
     "source_version": "v01",
     "web": "assets/img/member/satirm-01member-v01.webp",
     "section": "members/SatirM",
-    "status": "selected",
-    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)"
+    "status": "live",
+    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)",
+    "live_since": "2026-12-04"
   },
   {
     "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website_01Member_Ardira_1x1-LogoOverlay-v01.png",
     "source_version": "v01",
     "web": "assets/img/member/ardira-01member-v01.webp",
     "section": "members/Ardira",
-    "status": "selected",
-    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)"
+    "status": "live",
+    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)",
+    "live_since": "2026-12-04"
   },
   {
     "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website_01Member_Yanyan_1x1-LogoOverlay-v01.png",
     "source_version": "v01",
     "web": "assets/img/member/yanyan-01member-v01.webp",
     "section": "members/Yanyan",
-    "status": "selected",
-    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)"
+    "status": "live",
+    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)",
+    "live_since": "2026-12-04"
   },
   {
     "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website_01Member_NingAyu_1x1-LogoOverlay-v01.png",
     "source_version": "v01",
     "web": "assets/img/member/ningayu-01member-v01.webp",
     "section": "members/NingAyu",
-    "status": "selected",
-    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)"
+    "status": "live",
+    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)",
+    "live_since": "2026-12-04"
   },
   {
     "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website_01Member_Elodie_1x1-LogoOverlay-v01.png",
     "source_version": "v01",
     "web": "assets/img/member/elodie-01member-v01.webp",
     "section": "members/Elodie",
-    "status": "selected",
-    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)"
+    "status": "live",
+    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)",
+    "live_since": "2026-12-04"
   },
   {
     "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website_01Member_BannyW_1x1-LogoOverlay-v01.png",
     "source_version": "v01",
     "web": "assets/img/member/bannyw-01member-v01.webp",
     "section": "members/BannyW",
-    "status": "selected",
-    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)"
+    "status": "live",
+    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)",
+    "live_since": "2026-12-04"
   }
 ]
