@@ -2671,62 +2671,125 @@
     "source_version": "v04",
     "web": "assets/img/member/ina-high-angle-selfie-v04.webp",
     "section": "members/Ina",
-    "status": "live",
+    "status": "replaced",
     "approved_by": "Ina 2026-12-02; 01 Member placement 2026-12-03",
-    "live_since": "2026-12-03"
+    "live_since": "2026-12-03",
+    "replaced_on": "2026-12-04"
   },
   {
     "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website-SatirM-HighAngleSelfie-LogoOverlay-1x1-v01.png",
     "source_version": "v01",
     "web": "assets/img/member/satirm-high-angle-selfie-v01.webp",
     "section": "members/SatirM",
-    "status": "live",
+    "status": "replaced",
     "approved_by": "Ina 2026-12-03 (01 Member portrait)",
-    "live_since": "2026-12-03"
+    "live_since": "2026-12-03",
+    "replaced_on": "2026-12-04"
   },
   {
     "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website-Ardira-HighAngleSelfie-LogoOverlay-1x1-v01.png",
     "source_version": "v01",
     "web": "assets/img/member/ardira-high-angle-selfie-v01.webp",
     "section": "members/Ardira",
-    "status": "live",
+    "status": "replaced",
     "approved_by": "Ina 2026-12-03 (01 Member portrait)",
-    "live_since": "2026-12-03"
+    "live_since": "2026-12-03",
+    "replaced_on": "2026-12-04"
   },
   {
     "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website-Yanyan-HighAngleSelfie-LogoOverlay-1x1-v01.png",
     "source_version": "v01",
     "web": "assets/img/member/yanyan-high-angle-selfie-v01.webp",
     "section": "members/Yanyan",
-    "status": "live",
+    "status": "replaced",
     "approved_by": "Ina 2026-12-03 (01 Member portrait)",
-    "live_since": "2026-12-03"
+    "live_since": "2026-12-03",
+    "replaced_on": "2026-12-04"
   },
   {
     "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website-NingAyu-HighAngleSelfie-LogoOverlay-1x1-v01.png",
     "source_version": "v01",
     "web": "assets/img/member/ningayu-high-angle-selfie-v01.webp",
     "section": "members/NingAyu",
-    "status": "live",
+    "status": "replaced",
     "approved_by": "Ina 2026-12-03 (01 Member portrait)",
-    "live_since": "2026-12-03"
+    "live_since": "2026-12-03",
+    "replaced_on": "2026-12-04"
   },
   {
     "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website-Elodie-HighAngleSelfie-LogoOverlay-1x1-v01.png",
     "source_version": "v01",
     "web": "assets/img/member/elodie-high-angle-selfie-v01.webp",
     "section": "members/Elodie",
-    "status": "live",
+    "status": "replaced",
     "approved_by": "Ina 2026-12-03 (01 Member portrait)",
-    "live_since": "2026-12-03"
+    "live_since": "2026-12-03",
+    "replaced_on": "2026-12-04"
   },
   {
     "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website-BannyW-HighAngleSelfie-LogoOverlay-1x1-v01.png",
     "source_version": "v01",
     "web": "assets/img/member/bannyw-high-angle-selfie-v01.webp",
     "section": "members/BannyW",
-    "status": "live",
+    "status": "replaced",
     "approved_by": "Ina 2026-12-03 (01 Member portrait)",
-    "live_since": "2026-12-03"
+    "live_since": "2026-12-03",
+    "replaced_on": "2026-12-04"
+  },
+  {
+    "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website_01Member_Ina_1x1-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/member/ina-01member-v01.webp",
+    "section": "members/Ina",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)"
+  },
+  {
+    "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website_01Member_SatirM_1x1-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/member/satirm-01member-v01.webp",
+    "section": "members/SatirM",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)"
+  },
+  {
+    "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website_01Member_Ardira_1x1-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/member/ardira-01member-v01.webp",
+    "section": "members/Ardira",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)"
+  },
+  {
+    "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website_01Member_Yanyan_1x1-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/member/yanyan-01member-v01.webp",
+    "section": "members/Yanyan",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)"
+  },
+  {
+    "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website_01Member_NingAyu_1x1-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/member/ningayu-01member-v01.webp",
+    "section": "members/NingAyu",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)"
+  },
+  {
+    "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website_01Member_Elodie_1x1-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/member/elodie-01member-v01.webp",
+    "section": "members/Elodie",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)"
+  },
+  {
+    "source": "02 Projects/Social Media/Fashion Photoshoot/06 Final/Website_01Member_BannyW_1x1-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/member/bannyw-01member-v01.webp",
+    "section": "members/BannyW",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-04 (logo composite and 01 Member placement)"
   }
 ]
