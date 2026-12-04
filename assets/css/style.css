@@ -324,6 +324,9 @@ html[lang="ja"] .playlist-count { font-family: var(--jp); }
   .art figcaption { font-size: 10px; letter-spacing: .08em; }
   .filter-panel .filters { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 calc(var(--pad) * -1); padding: 0 var(--pad) 4px; }
   .filter-panel .filters::-webkit-scrollbar { display: none; }
+  /* Gallery: show every Category and Member chip, wrapped onto rows, no side-scrolling */
+  .filter-panel[data-filter-scope="art-grid"] .filters { flex-wrap: wrap; overflow: visible; margin: 0; padding: 0; gap: 6px; }
+  .filter-panel[data-filter-scope="art-grid"] .chip { padding: 5px 10px; font-size: 11px; letter-spacing: .06em; }
   .cat-tile { aspect-ratio: 1 / 1; }
 }
 

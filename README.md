@@ -33,12 +33,11 @@ Filters can be linked: `gallery.html?cat=music&member=SatirM`, `watch.html?membe
 
 To preview on your PC, double-click `index.html` (YouTube and Spotify need internet).
 
-## Put it online (first time)
+## Put it online
 
-1. On github.com (account **YakruzA**) create a new **public** repository named `yakruzaina`. Leave it empty.
-2. Upload everything in this folder: either drag the files into the repository page ("uploading an existing file"), or use GitHub Desktop: *Add local repository* → this folder → *Publish*.
-3. In the repository: **Settings → Pages → Build and deployment → Source: Deploy from a branch**, branch `main`, folder `/ (root)`, Save.
-4. After a minute the site is live at https://yakruza.github.io/yakruzaina/
+The site is live at https://yakruza.github.io/yakruzaina/ (repository `YakruzA/yakruzaina`).
+
+To publish changes: open GitHub Desktop → Current repository **Site** → Commit to main → **Push origin**. GitHub updates the site in 1–3 minutes (Ctrl+F5 to refresh).
 
 ## Credits
 

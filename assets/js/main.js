@@ -141,7 +141,9 @@
     $$('[data-filter]', p.panel).forEach(g => g.addEventListener('click', e => {
       const chip = e.target.closest('.chip');
       if (!chip) return;
-      p.groups[g.dataset.filter] = chip.dataset.value;
+      // Tapping the chip that is already chosen clears it back to "All".
+      const key = g.dataset.filter;
+      p.groups[key] = (chip.dataset.value === p.groups[key]) ? 'all' : chip.dataset.value;
       apply(p);
       syncUrl(p);
     }));
