@@ -202,7 +202,7 @@
     const openVideo = (id, title, short) => {
       frame.innerHTML = '';
       const f = document.createElement('iframe');
-      f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&playsinline=1`;
+      f.src = `https://www.youtube.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&playsinline=1`;
       f.title = title || 'YouTube';
       f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
       f.allowFullscreen = true;
@@ -230,7 +230,7 @@
     const frame = $('.player-frame', player);
     frame.innerHTML = '';
     const f = document.createElement('iframe');
-    f.src = `https://www.youtube-nocookie.com/embed/videoseries?list=${encodeURIComponent(a.dataset.playlist)}&autoplay=1&rel=0&playsinline=1`;
+    f.src = `https://www.youtube.com/embed/videoseries?list=${encodeURIComponent(a.dataset.playlist)}&autoplay=1&rel=0&playsinline=1`;
     f.title = 'Scene & Motion · YakruzaIna';
     f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     f.allowFullscreen = true;

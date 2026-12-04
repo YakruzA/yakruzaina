@@ -44,4 +44,4 @@ To publish changes: open GitHub Desktop → Current repository **Site** → Comm
 - Fonts: Bodoni Moda, Plus Jakarta Sans, Zen Kaku Gothic New (SIL Open Font License), self-hosted from Fontsource.
 - Motion: GSAP and ScrollTrigger (GreenSock standard license), Lenis (MIT).
 - Icons: Solar (CC BY 4.0), Simple Icons (CC0).
-- Videos play from YouTube (privacy-enhanced `youtube-nocookie.com` embeds, loaded only when clicked); music from Spotify embeds.
+- Videos play from YouTube (standard `youtube.com/embed`, so signed-in viewers keep Premium and history; loaded only when clicked); music from Spotify embeds.
