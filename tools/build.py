@@ -195,10 +195,10 @@ def frame(page, title_en, desc, body, extra_js=""):
   <div class="player-backdrop" data-close></div>
   <div class="player-box">
     <div class="player-frame"></div>
-    <div class="player-bar">
-      <p class="player-title"></p>
-      <a class="player-yt slash" href="#" target="_blank" rel="noopener"><span data-i18n="yt">{t("yt")}</span>{icon("arrow-right-up-linear", 16)}</a>
-      <button type="button" class="icon-btn" data-close data-i18n-label="close" aria-label="{t("close")}">{icon("close-circle-linear", 28)}</button>
+    <div class="modal-bar">
+      <button type="button" class="icon-btn m-prev" data-i18n-label="prev" aria-label="{t("prev")}">{icon("arrow-left-linear", 30)}</button>
+      <button type="button" class="icon-btn m-close" data-close data-i18n-label="close" aria-label="{t("close")}">{icon("close-circle-linear", 34)}</button>
+      <button type="button" class="icon-btn m-next" data-i18n-label="next" aria-label="{t("next")}">{icon("arrow-right-linear", 30)}</button>
     </div>
   </div>
 </div>
@@ -429,10 +429,14 @@ def gallery():
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery" hidden>
   <div class="player-backdrop" data-close></div>
-  <figure class="lightbox-fig"><img class="lightbox-img" alt=""><figcaption class="lightbox-cap"></figcaption></figure>
-  <button type="button" class="icon-btn lb-prev" data-i18n-label="prev" aria-label="{t("prev")}">{icon("arrow-left-linear", 30)}</button>
-  <button type="button" class="icon-btn lb-next" data-i18n-label="next" aria-label="{t("next")}">{icon("arrow-right-linear", 30)}</button>
-  <button type="button" class="icon-btn lb-close" data-close data-i18n-label="close" aria-label="{t("close")}">{icon("close-circle-linear", 30)}</button>
+  <div class="lightbox-box">
+    <img class="lightbox-img" alt="">
+    <div class="modal-bar">
+      <button type="button" class="icon-btn m-prev" data-i18n-label="prev" aria-label="{t("prev")}">{icon("arrow-left-linear", 30)}</button>
+      <button type="button" class="icon-btn m-close" data-close data-i18n-label="close" aria-label="{t("close")}">{icon("close-circle-linear", 34)}</button>
+      <button type="button" class="icon-btn m-next" data-i18n-label="next" aria-label="{t("next")}">{icon("arrow-right-linear", 30)}</button>
+    </div>
+  </div>
 </div>'''
     return frame("gallery", "Gallery · YakruzaIna",
                  "YakruzaIna gallery: music art, daily life, character art, fantasy, realistic, arch x fashion, cinematic stills and label art.",

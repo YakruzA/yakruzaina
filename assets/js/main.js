@@ -173,88 +173,108 @@
 
   /* ---------- dialogs (video player, lightbox) ---------- */
   let lastFocus = null;
+  let openD = null;
+  // The phone's Back button closes an open video/image instead of leaving the page:
+  // opening a dialog adds one history step, Back removes it and we close the dialog.
   function openDialog(d) {
     lastFocus = document.activeElement;
     d.hidden = false;
+    openD = d;
     document.body.style.overflow = 'hidden';
     if (lenis) lenis.stop();
-    const f = $('[data-close].icon-btn', d) || $('button', d);
-    if (f) f.focus();
+    try { history.pushState({ ykiModal: true }, ''); } catch (_) {}
+    const f = $('.m-close', d) || $('button', d);
+    if (f) f.focus({ preventScroll: true });
   }
-  function closeDialog(d) {
+  function hideDialog(d) {
+    if (d.hidden) return;
     d.hidden = true;
+    openD = null;
+    if (d.onHide) d.onHide();
     document.body.style.overflow = '';
     if (lenis) lenis.start();
-    if (lastFocus) lastFocus.focus();
+    if (lastFocus) lastFocus.focus({ preventScroll: true });
   }
+  function closeDialog(d) {
+    if (history.state && history.state.ykiModal) history.back(); // popstate below hides it
+    else hideDialog(d);
+  }
+  window.addEventListener('popstate', () => { if (openD) hideDialog(openD); });
   function trap(d, e) {
     if (e.key !== 'Tab') return;
-    const items = $$('a[href], button:not([hidden]), iframe', d).filter(x => x.offsetParent !== null);
+    const items = $$('a[href], button:not([hidden]), iframe', d).filter(x => x.offsetParent !== null && x.style.visibility !== 'hidden');
     if (!items.length) return;
     const first = items[0], last = items[items.length - 1];
     if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
     else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   }
+  const setNav = (d, on) => $$('.m-prev, .m-next', d).forEach(x => { x.style.visibility = on ? '' : 'hidden'; });
 
   const player = $('#player');
   if (player) {
     const frame = $('.player-frame', player);
-    const openVideo = (id, title, short) => {
+    let list = [], pos = 0;
+    const load = src => {
       frame.innerHTML = '';
       const f = document.createElement('iframe');
-      f.src = `https://www.youtube.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&playsinline=1`;
-      f.title = title || 'YouTube';
+      f.src = src;
+      f.title = 'YouTube';
       f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
       f.allowFullscreen = true;
       frame.appendChild(f);
-      $('.player-title', player).textContent = title || '';
-      $('.player-yt', player).href = short ? `https://www.youtube.com/shorts/${id}` : `https://www.youtube.com/watch?v=${id}`;
-      $('.player-box', player).classList.toggle('is-short', !!short);
-      openDialog(player);
     };
-    const closeVideo = () => { frame.innerHTML = ''; closeDialog(player); };
+    const play = i => {
+      pos = (i + list.length) % list.length;
+      const b = list[pos];
+      load(`https://www.youtube.com/embed/${encodeURIComponent(b.dataset.yt)}?autoplay=1&rel=0&playsinline=1`);
+      $('iframe', frame).title = b.dataset.title || 'YouTube';
+      $('.player-box', player).classList.toggle('is-short', b.hasAttribute('data-short'));
+    };
+    player.onHide = () => { frame.innerHTML = ''; };
     document.addEventListener('click', e => {
       const b = e.target.closest('[data-yt]');
       if (!b || e.metaKey || e.ctrlKey || e.shiftKey) return;
       e.preventDefault();
-      openVideo(b.dataset.yt, b.dataset.title, b.hasAttribute('data-short'));
+      // previous/next stay within the same group (Shorts with Shorts, long videos with long videos)
+      const short = b.hasAttribute('data-short');
+      const scope = b.closest('section') || document;
+      const seen = new Set();
+      list = $$('[data-yt]', scope).filter(x => x.hasAttribute('data-short') === short && x.offsetParent !== null && !seen.has(x.dataset.yt) && seen.add(x.dataset.yt));
+      if (!list.includes(b)) list = [b];
+      setNav(player, list.length > 1);
+      play(list.indexOf(b));
+      openDialog(player);
     });
-    $$('[data-close]', player).forEach(x => x.addEventListener('click', closeVideo));
-    player.addEventListener('keydown', e => { if (e.key === 'Escape') closeVideo(); trap(player, e); });
-  }
+    $('.m-prev', player).addEventListener('click', () => play(pos - 1));
+    $('.m-next', player).addEventListener('click', () => play(pos + 1));
+    $$('[data-close]', player).forEach(x => x.addEventListener('click', () => closeDialog(player)));
+    player.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeDialog(player);
+      trap(player, e);
+    });
 
-  /* ---------- Scene & Motion: "play all" opens the playlist in the player ---------- */
-  $$('[data-playlist]').forEach(a => a.addEventListener('click', e => {
-    if (e.metaKey || e.ctrlKey || e.shiftKey || !player) return;
-    e.preventDefault();
-    const frame = $('.player-frame', player);
-    frame.innerHTML = '';
-    const f = document.createElement('iframe');
-    f.src = `https://www.youtube.com/embed/videoseries?list=${encodeURIComponent(a.dataset.playlist)}&autoplay=1&rel=0&playsinline=1`;
-    f.title = 'Scene & Motion · YakruzaIna';
-    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-    f.allowFullscreen = true;
-    frame.appendChild(f);
-    $('.player-title', player).textContent = 'Scene & Motion · YakruzaIna';
-    $('.player-yt', player).href = a.href;
-    $('.player-box', player).classList.remove('is-short');
-    openDialog(player);
-  }));
+    /* ---------- Scene & Motion: "play all" opens the playlist in the player ---------- */
+    $$('[data-playlist]').forEach(a => a.addEventListener('click', e => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      load(`https://www.youtube.com/embed/videoseries?list=${encodeURIComponent(a.dataset.playlist)}&autoplay=1&rel=0&playsinline=1`);
+      $('.player-box', player).classList.remove('is-short');
+      setNav(player, false); // the YouTube playlist player has its own next/previous
+      openDialog(player);
+    }));
+  }
 
   /* ---------- gallery lightbox ---------- */
   const lb = $('#lightbox');
   if (lb) {
     const lbImg = $('.lightbox-img', lb);
-    const lbCap = $('.lightbox-cap', lb);
     let lbIndex = 0;
     const visible = () => $$('#art-grid .art:not([hidden]) .art-link').map(a => Number(a.dataset.index));
     const show = i => {
       lbIndex = i;
       const g = GALLERY[i];
       lbImg.src = g.src;
-      lbImg.alt = g.title || '';
-      const cat = (I18N[html.lang] || {})['cat.' + g.cat] || '';
-      lbCap.textContent = [g.title, g.members, cat].filter(Boolean).join(' · ');
+      lbImg.alt = [g.title, g.members].filter(Boolean).join(' · ');
     };
     const step = dir => {
       const list = visible();
@@ -264,11 +284,14 @@
     $$('.art-link').forEach(a => a.addEventListener('click', e => {
       e.preventDefault();
       show(Number(a.dataset.index));
+      setNav(lb, visible().length > 1);
       openDialog(lb);
     }));
-    $('.lb-prev', lb).addEventListener('click', () => step(-1));
-    $('.lb-next', lb).addEventListener('click', () => step(1));
+    $('.m-prev', lb).addEventListener('click', () => step(-1));
+    $('.m-next', lb).addEventListener('click', () => step(1));
     $$('[data-close]', lb).forEach(x => x.addEventListener('click', () => closeDialog(lb)));
+    // tapping the empty space around the picture closes it, like the dark background
+    $('.lightbox-box', lb).addEventListener('click', e => { if (e.target === e.currentTarget) closeDialog(lb); });
     lb.addEventListener('keydown', e => {
       if (e.key === 'Escape') closeDialog(lb);
       if (e.key === 'ArrowLeft') step(-1);
