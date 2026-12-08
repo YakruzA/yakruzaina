@@ -1345,6 +1345,45 @@
     },
     {
       "cat": "daily",
+      "src": "daily/daily-post-2026-12-07-ningayu-01",
+      "w": 1672,
+      "h": 941,
+      "title": "Photobomb — Ning Ayu",
+      "members": [
+        "NingAyu",
+        "Yanyan"
+      ],
+      "group": "Comedic Events",
+      "checked": "GPT 2026-12-09 (visual and owning QC)"
+    },
+    {
+      "cat": "daily",
+      "src": "daily/daily-post-2026-12-07-ina-03",
+      "w": 1672,
+      "h": 941,
+      "title": "Photobomb — Anego Ina",
+      "members": [
+        "Ina",
+        "Yanyan"
+      ],
+      "group": "Comedic Events",
+      "checked": "GPT 2026-12-09 (visual and owning QC)"
+    },
+    {
+      "cat": "daily",
+      "src": "daily/daily-post-2026-12-07-bannyw-02",
+      "w": 1672,
+      "h": 941,
+      "title": "Photobomb — BannyW",
+      "members": [
+        "BannyW",
+        "Yanyan"
+      ],
+      "group": "Comedic Events",
+      "checked": "GPT 2026-12-09 (visual and owning QC)"
+    },
+    {
+      "cat": "daily",
       "src": "daily/2026-09-25-dailypost-chibislice-bannyw-02-managerchairnest-v02",
       "w": 1254,
       "h": 1254,
@@ -1368,6 +1407,96 @@
       ],
       "group": "ChibiSlice",
       "checked": "Claude 2026-12-03 (visual)"
+    },
+    {
+      "cat": "realistic",
+      "src": "realistic/daily-post-2026-12-08-yanyan-03",
+      "w": 1024,
+      "h": 1536,
+      "title": "Failed Photo Collage — Yanyan",
+      "members": [
+        "Yanyan",
+        "Ina"
+      ],
+      "group": "Failed Amateur Photos",
+      "checked": "GPT 2026-12-09 (visual and owning QC)"
+    },
+    {
+      "cat": "realistic",
+      "src": "realistic/daily-post-2026-12-08-satirm-01",
+      "w": 1024,
+      "h": 1536,
+      "title": "Failed Photo Collage — SatirM",
+      "members": [
+        "SatirM",
+        "Yanyan"
+      ],
+      "group": "Failed Amateur Photos",
+      "checked": "GPT 2026-12-09 (visual and owning QC)"
+    },
+    {
+      "cat": "realistic",
+      "src": "realistic/daily-post-2026-12-08-elodie-02",
+      "w": 1024,
+      "h": 1536,
+      "title": "Failed Photo Collage — Elodie",
+      "members": [
+        "Elodie",
+        "NingAyu"
+      ],
+      "group": "Failed Amateur Photos",
+      "checked": "GPT 2026-12-09 (visual and owning QC)"
+    },
+    {
+      "cat": "realistic",
+      "src": "realistic/daily-post-2026-12-06-satirm-03",
+      "w": 1024,
+      "h": 1536,
+      "title": "Failed Photo Collage — SatirM",
+      "members": [
+        "SatirM",
+        "Ina"
+      ],
+      "group": "Failed Amateur Photos",
+      "checked": "GPT 2026-12-09 (visual and owning QC)"
+    },
+    {
+      "cat": "realistic",
+      "src": "realistic/daily-post-2026-12-06-elodie-01",
+      "w": 1024,
+      "h": 1536,
+      "title": "Failed Photo Collage — Elodie",
+      "members": [
+        "Elodie",
+        "Yanyan"
+      ],
+      "group": "Failed Amateur Photos",
+      "checked": "GPT 2026-12-09 (visual and owning QC)"
+    },
+    {
+      "cat": "realistic",
+      "src": "realistic/daily-post-2026-12-06-bannyw-04",
+      "w": 1024,
+      "h": 1536,
+      "title": "Failed Photo Collage — BannyW",
+      "members": [
+        "BannyW",
+        "Ardira"
+      ],
+      "group": "Failed Amateur Photos",
+      "checked": "GPT 2026-12-09 (visual and owning QC)"
+    },
+    {
+      "cat": "realistic",
+      "src": "realistic/daily-post-2026-12-06-ardira-02",
+      "w": 1024,
+      "h": 1536,
+      "title": "Failed Photo Collage — Ardira",
+      "members": [
+        "Ardira"
+      ],
+      "group": "Failed Amateur Photos",
+      "checked": "GPT 2026-12-09 (visual and owning QC)"
     },
     {
       "cat": "realistic",
@@ -1433,6 +1562,30 @@
       ],
       "group": "ProPhoto",
       "checked": "Claude 2026-12-03 (visual)"
+    },
+    {
+      "cat": "archfashion",
+      "src": "archfashion/daily-post-2026-12-03-satirm-01",
+      "w": 941,
+      "h": 1672,
+      "title": "Architecture and Fashion — SatirM",
+      "members": [
+        "SatirM"
+      ],
+      "group": "Architecture and Fashion",
+      "checked": "GPT 2026-12-09 (visual and owning QC)"
+    },
+    {
+      "cat": "archfashion",
+      "src": "archfashion/daily-post-2026-12-03-ina-03",
+      "w": 941,
+      "h": 1672,
+      "title": "Architecture and Fashion — Anego Ina",
+      "members": [
+        "Ina"
+      ],
+      "group": "Architecture and Fashion",
+      "checked": "GPT 2026-12-09 (visual and owning QC)"
     },
     {
       "cat": "archfashion",
@@ -4210,6 +4363,103 @@
     }
   ],
   "clips": [
+    {
+      "id": "XF_t7hQcYho",
+      "title": "CatBlob 10",
+      "member": "Anego Ina & Ning Ayu",
+      "members": [
+        "Ina",
+        "NingAyu"
+      ],
+      "friends": [],
+      "style": "Motion",
+      "ratio": "9x16",
+      "date": "2026-12-09",
+      "source": "02 Projects/Social Media/Videos Post/06 Final/CatBlob10_Ina-NingAyu.mp4"
+    },
+    {
+      "id": "TsN4F04ZPjM",
+      "title": "Instrumental Album Preview",
+      "member": "Anego Ina",
+      "members": [
+        "Ina"
+      ],
+      "friends": [],
+      "style": "Motion",
+      "ratio": "1x1",
+      "date": "2026-12-09",
+      "source": "02 Projects/Social Media/Videos Post/06 Final/Instrumental Album Promo_Ina_Motion #1.mp4"
+    },
+    {
+      "id": "n-XvNRbton0",
+      "title": "CatBlob 11",
+      "member": "Anego Ina & SatirM",
+      "members": [
+        "Ina",
+        "SatirM"
+      ],
+      "friends": [],
+      "style": "Motion",
+      "ratio": "9x16",
+      "date": "2026-12-09",
+      "source": "02 Projects/Social Media/Videos Post/06 Final/CatBlob11_Ina-SatirM.mp4"
+    },
+    {
+      "id": "66CEC21sDfE",
+      "title": "CatBlob 12",
+      "member": "Anego Ina & Ning Ayu",
+      "members": [
+        "Ina",
+        "NingAyu"
+      ],
+      "friends": [],
+      "style": "Motion",
+      "ratio": "9x16",
+      "date": "2026-12-09",
+      "source": "02 Projects/Social Media/Videos Post/06 Final/CatBlob12_Ina-NingAyu.mp4"
+    },
+    {
+      "id": "fbufVac10-8",
+      "title": "CatBlob 13",
+      "member": "Anego Ina & BannyW",
+      "members": [
+        "Ina",
+        "BannyW"
+      ],
+      "friends": [],
+      "style": "Motion",
+      "ratio": "9x16",
+      "date": "2026-12-09",
+      "source": "02 Projects/Social Media/Videos Post/06 Final/CatBlob13_Ina-BannyW.mp4"
+    },
+    {
+      "id": "nGq-z_RatT8",
+      "title": "CatBlob 14",
+      "member": "Anego Ina & Ardira",
+      "members": [
+        "Ina",
+        "Ardira"
+      ],
+      "friends": [],
+      "style": "Motion",
+      "ratio": "9x16",
+      "date": "2026-12-09",
+      "source": "02 Projects/Social Media/Videos Post/06 Final/CatBlob14_Ina-Ardira.mp4"
+    },
+    {
+      "id": "LNDepfu46Cs",
+      "title": "CatBlob 15",
+      "member": "Anego Ina & Ning Ayu",
+      "members": [
+        "Ina",
+        "NingAyu"
+      ],
+      "friends": [],
+      "style": "Motion",
+      "ratio": "9x16",
+      "date": "2026-12-09",
+      "source": "02 Projects/Social Media/Videos Post/06 Final/CatBlob15_Ina-NingAyu.mp4"
+    },
     {
       "id": "1_OGLiSOqMI",
       "title": "CatBlob 03",
