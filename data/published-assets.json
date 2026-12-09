@@ -2950,5 +2950,13 @@
     "section": "watch/clips",
     "status": "selected",
     "approved_by": "Ina 2026-12-08 (clip selection); 2026-12-09 (YouTube upload and website update)"
+  },
+  {
+    "source": "02 Projects/Music/Yanyan_EP/Star Star_Yanyan/06 Final/StarStar-Yanyan-MV-Subtitled-16x9-v01.mp4",
+    "source_version": "v01",
+    "web": "youtube:dWzIr313sA0",
+    "section": "watch/mv",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-09 (website update)"
   }
 ]
