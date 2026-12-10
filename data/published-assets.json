@@ -1243,7 +1243,7 @@
     "source_version": "v02",
     "web": "assets/img/gallery/fantasy/2026-10-20-dailypost-illustration-ardira-01-frostbell-v01.webp",
     "section": "gallery/fantasy",
-    "status": "live",
+    "status": "removed", "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -1252,7 +1252,7 @@
     "source_version": "v01",
     "web": "assets/img/gallery/fantasy/2026-10-20-dailypost-illustration-bannyw-03-clockworkfeint-v01.webp",
     "section": "gallery/fantasy",
-    "status": "live",
+    "status": "removed", "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -1504,7 +1504,7 @@
     "source_version": "v01",
     "web": "assets/img/gallery/fantasy/2026-11-10-dailypost-illustration-ningayu-02-v01.webp",
     "section": "gallery/fantasy",
-    "status": "live",
+    "status": "removed", "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -1513,7 +1513,7 @@
     "source_version": "v01",
     "web": "assets/img/gallery/fantasy/2026-11-10-dailypost-illustration-satirm-01-v01.webp",
     "section": "gallery/fantasy",
-    "status": "live",
+    "status": "removed", "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -1684,7 +1684,7 @@
     "source_version": "v01",
     "web": "assets/img/gallery/fantasy/2026-11-19-dailypost-gacha-ardira-02-v01.webp",
     "section": "gallery/fantasy",
-    "status": "live",
+    "status": "removed", "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -1693,7 +1693,7 @@
     "source_version": "v01",
     "web": "assets/img/gallery/fantasy/2026-11-19-dailypost-gacha-elodie-01-v01.webp",
     "section": "gallery/fantasy",
-    "status": "live",
+    "status": "removed", "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -1828,7 +1828,7 @@
     "source_version": "v01",
     "web": "assets/img/gallery/fantasy/2026-11-25-dailypost-fantasy-satirm-01-v01.webp",
     "section": "gallery/fantasy",
-    "status": "live",
+    "status": "removed", "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -1900,7 +1900,7 @@
     "source_version": "v01",
     "web": "assets/img/gallery/fantasy/2026-11-28-dailypost-gacha-anegoina-03-v01.webp",
     "section": "gallery/fantasy",
-    "status": "live",
+    "status": "removed", "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -1909,7 +1909,7 @@
     "source_version": "v01",
     "web": "assets/img/gallery/fantasy/2026-11-28-dailypost-gacha-ardira-02-v01.webp",
     "section": "gallery/fantasy",
-    "status": "live",
+    "status": "removed", "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -2958,5 +2958,37 @@
     "section": "watch/mv",
     "status": "selected",
     "approved_by": "Ina 2026-12-09 (website update)"
+  },
+  {
+    "source": "02 Projects/Social Media/Daily Post/03 Production/Images/2026-12-10 - Fantasy Illustrations - SatirM - manual-002/2026-12-10-DailyPost-FantasyBattle-SatirM-Scene01-Momentum-21x9-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/gallery/cinematic/frostfury-satirm-momentum.webp",
+    "section": "gallery/cinematic",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-10 (logo composite and website selection)"
+  },
+  {
+    "source": "02 Projects/Social Media/Daily Post/03 Production/Images/2026-12-10 - Fantasy Illustrations - SatirM - manual-002/2026-12-10-DailyPost-FantasyBattle-SatirM-Scene02-Peak-21x9-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/gallery/cinematic/frostfury-satirm-peak.webp",
+    "section": "gallery/cinematic",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-10 (logo composite and website selection)"
+  },
+  {
+    "source": "02 Projects/Social Media/Daily Post/03 Production/Images/2026-12-10 - Fantasy Illustrations - SatirM - manual-002/2026-12-10-DailyPost-FantasyBattle-SatirM-Scene03-Stillness-21x9-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/gallery/cinematic/frostfury-satirm-stillness.webp",
+    "section": "gallery/cinematic",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-10 (logo composite and website selection)"
+  },
+  {
+    "source": "02 Projects/Social Media/Daily Post/03 Production/Images/2026-12-10 - Fantasy Illustrations - SatirM - manual-002/2026-12-10-DailyPost-Frostfury-Flirty-SatirM-WardrobeSheet-16x9-LogoOverlay-v02.png",
+    "source_version": "v02",
+    "web": "assets/img/gallery/fantasy/frostfury-satirm-character-sheet.webp",
+    "section": "gallery/fantasy",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-10 (logo composite and website selection)"
   }
 ]

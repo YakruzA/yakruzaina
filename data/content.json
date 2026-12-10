@@ -1620,6 +1620,18 @@
     },
     {
       "cat": "fantasy",
+      "src": "fantasy/frostfury-satirm-character-sheet",
+      "w": 1672,
+      "h": 941,
+      "title": "Frostfury — Character Sheet",
+      "members": [
+        "SatirM"
+      ],
+      "group": "Frostfury | Fantasy Battle Visual",
+      "checked": "Codex 2026-12-10 (visual and package QC)"
+    },
+    {
+      "cat": "fantasy",
       "src": "fantasy/2026-09-27-dailypost-illustration-anegoina-01-eclipsevanguard-v01",
       "w": 941,
       "h": 1672,
@@ -2383,30 +2395,6 @@
     },
     {
       "cat": "fantasy",
-      "src": "fantasy/2026-10-20-dailypost-illustration-ardira-01-frostbell-v01",
-      "w": 941,
-      "h": 1672,
-      "title": "Illustration Ardira 01 Frostbell v01",
-      "members": [
-        "Ardira"
-      ],
-      "group": "Illustration",
-      "checked": "Claude 2026-12-03 (visual, unchanged)"
-    },
-    {
-      "cat": "fantasy",
-      "src": "fantasy/2026-10-20-dailypost-illustration-bannyw-03-clockworkfeint-v01",
-      "w": 940,
-      "h": 1672,
-      "title": "Illustration BannyW 03 Clockworkfeint v01",
-      "members": [
-        "BannyW"
-      ],
-      "group": "Illustration",
-      "checked": "Claude 2026-12-03 (visual, unchanged)"
-    },
-    {
-      "cat": "fantasy",
       "src": "fantasy/2026-10-20-dailypost-illustration-ningayu-02-stormduelist-v01",
       "w": 941,
       "h": 1672,
@@ -2743,30 +2731,6 @@
     },
     {
       "cat": "fantasy",
-      "src": "fantasy/2026-11-10-dailypost-illustration-ningayu-02-v01",
-      "w": 941,
-      "h": 1672,
-      "title": "Illustration NingAyu 02 v01",
-      "members": [
-        "NingAyu"
-      ],
-      "group": "Illustration",
-      "checked": "Claude 2026-12-03 (visual, unchanged)"
-    },
-    {
-      "cat": "fantasy",
-      "src": "fantasy/2026-11-10-dailypost-illustration-satirm-01-v01",
-      "w": 941,
-      "h": 1672,
-      "title": "Illustration SatirM 01 v01",
-      "members": [
-        "SatirM"
-      ],
-      "group": "Illustration",
-      "checked": "Claude 2026-12-03 (visual, unchanged)"
-    },
-    {
-      "cat": "fantasy",
       "src": "fantasy/2026-11-10-dailypost-illustration-yanyan-03-v01",
       "w": 941,
       "h": 1672,
@@ -2990,30 +2954,6 @@
     },
     {
       "cat": "fantasy",
-      "src": "fantasy/2026-11-19-dailypost-gacha-ardira-02-v01",
-      "w": 941,
-      "h": 1672,
-      "title": "Gacha Ardira 02 v01",
-      "members": [
-        "Ardira"
-      ],
-      "group": "Gacha",
-      "checked": "Claude 2026-12-03 (visual, unchanged)"
-    },
-    {
-      "cat": "fantasy",
-      "src": "fantasy/2026-11-19-dailypost-gacha-elodie-01-v01",
-      "w": 941,
-      "h": 1672,
-      "title": "Gacha Elodie 01 v01",
-      "members": [
-        "Elodie"
-      ],
-      "group": "Gacha",
-      "checked": "Claude 2026-12-03 (visual, unchanged)"
-    },
-    {
-      "cat": "fantasy",
       "src": "fantasy/2026-11-19-dailypost-gacha-yanyan-03-v02",
       "w": 941,
       "h": 1672,
@@ -3188,18 +3128,6 @@
     },
     {
       "cat": "fantasy",
-      "src": "fantasy/2026-11-25-dailypost-fantasy-satirm-01-v01",
-      "w": 941,
-      "h": 1672,
-      "title": "Fantasy SatirM 01 v01",
-      "members": [
-        "SatirM"
-      ],
-      "group": "Fantasy",
-      "checked": "Claude 2026-12-03 (visual, unchanged)"
-    },
-    {
-      "cat": "fantasy",
       "src": "fantasy/2026-11-25-dailypost-fantasy-yanyan-02-v01",
       "w": 941,
       "h": 1672,
@@ -3286,30 +3214,6 @@
         "SatirM"
       ],
       "group": "JPPrint",
-      "checked": "Claude 2026-12-03 (visual, unchanged)"
-    },
-    {
-      "cat": "fantasy",
-      "src": "fantasy/2026-11-28-dailypost-gacha-anegoina-03-v01",
-      "w": 941,
-      "h": 1672,
-      "title": "Gacha AnegoIna 03 v01",
-      "members": [
-        "Ina"
-      ],
-      "group": "Gacha",
-      "checked": "Claude 2026-12-03 (visual, unchanged)"
-    },
-    {
-      "cat": "fantasy",
-      "src": "fantasy/2026-11-28-dailypost-gacha-ardira-02-v01",
-      "w": 941,
-      "h": 1672,
-      "title": "Gacha Ardira 02 v01",
-      "members": [
-        "Ardira"
-      ],
-      "group": "Gacha",
       "checked": "Claude 2026-12-03 (visual, unchanged)"
     },
     {
@@ -3432,6 +3336,42 @@
       ],
       "group": "EverydaySlice",
       "checked": "Claude 2026-12-03 (visual, unchanged)"
+    },
+    {
+      "cat": "cinematic",
+      "src": "cinematic/frostfury-satirm-stillness",
+      "w": 1800,
+      "h": 773,
+      "title": "Frostfury — Stillness",
+      "members": [
+        "SatirM"
+      ],
+      "group": "Frostfury | Fantasy Battle Visual",
+      "checked": "Codex 2026-12-10 (visual and package QC)"
+    },
+    {
+      "cat": "cinematic",
+      "src": "cinematic/frostfury-satirm-peak",
+      "w": 1800,
+      "h": 773,
+      "title": "Frostfury — Peak",
+      "members": [
+        "SatirM"
+      ],
+      "group": "Frostfury | Fantasy Battle Visual",
+      "checked": "Codex 2026-12-10 (visual and package QC)"
+    },
+    {
+      "cat": "cinematic",
+      "src": "cinematic/frostfury-satirm-momentum",
+      "w": 1800,
+      "h": 773,
+      "title": "Frostfury — Momentum",
+      "members": [
+        "SatirM"
+      ],
+      "group": "Frostfury | Fantasy Battle Visual",
+      "checked": "Codex 2026-12-10 (visual and package QC)"
     },
     {
       "cat": "cinematic",
