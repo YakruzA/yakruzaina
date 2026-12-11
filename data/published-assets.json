@@ -1243,7 +1243,8 @@
     "source_version": "v02",
     "web": "assets/img/gallery/fantasy/2026-10-20-dailypost-illustration-ardira-01-frostbell-v01.webp",
     "section": "gallery/fantasy",
-    "status": "removed", "removed": "2026-12-10 deleted by Ina",
+    "status": "removed",
+    "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -1252,7 +1253,8 @@
     "source_version": "v01",
     "web": "assets/img/gallery/fantasy/2026-10-20-dailypost-illustration-bannyw-03-clockworkfeint-v01.webp",
     "section": "gallery/fantasy",
-    "status": "removed", "removed": "2026-12-10 deleted by Ina",
+    "status": "removed",
+    "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -1504,7 +1506,8 @@
     "source_version": "v01",
     "web": "assets/img/gallery/fantasy/2026-11-10-dailypost-illustration-ningayu-02-v01.webp",
     "section": "gallery/fantasy",
-    "status": "removed", "removed": "2026-12-10 deleted by Ina",
+    "status": "removed",
+    "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -1513,7 +1516,8 @@
     "source_version": "v01",
     "web": "assets/img/gallery/fantasy/2026-11-10-dailypost-illustration-satirm-01-v01.webp",
     "section": "gallery/fantasy",
-    "status": "removed", "removed": "2026-12-10 deleted by Ina",
+    "status": "removed",
+    "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -1684,7 +1688,8 @@
     "source_version": "v01",
     "web": "assets/img/gallery/fantasy/2026-11-19-dailypost-gacha-ardira-02-v01.webp",
     "section": "gallery/fantasy",
-    "status": "removed", "removed": "2026-12-10 deleted by Ina",
+    "status": "removed",
+    "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -1693,7 +1698,8 @@
     "source_version": "v01",
     "web": "assets/img/gallery/fantasy/2026-11-19-dailypost-gacha-elodie-01-v01.webp",
     "section": "gallery/fantasy",
-    "status": "removed", "removed": "2026-12-10 deleted by Ina",
+    "status": "removed",
+    "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -1828,7 +1834,8 @@
     "source_version": "v01",
     "web": "assets/img/gallery/fantasy/2026-11-25-dailypost-fantasy-satirm-01-v01.webp",
     "section": "gallery/fantasy",
-    "status": "removed", "removed": "2026-12-10 deleted by Ina",
+    "status": "removed",
+    "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -1900,7 +1907,8 @@
     "source_version": "v01",
     "web": "assets/img/gallery/fantasy/2026-11-28-dailypost-gacha-anegoina-03-v01.webp",
     "section": "gallery/fantasy",
-    "status": "removed", "removed": "2026-12-10 deleted by Ina",
+    "status": "removed",
+    "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -1909,7 +1917,8 @@
     "source_version": "v01",
     "web": "assets/img/gallery/fantasy/2026-11-28-dailypost-gacha-ardira-02-v01.webp",
     "section": "gallery/fantasy",
-    "status": "removed", "removed": "2026-12-10 deleted by Ina",
+    "status": "removed",
+    "removed": "2026-12-10 deleted by Ina",
     "approved_by": "Ina 2026-12-02",
     "live_since": "2026-12-03"
   },
@@ -2990,5 +2999,101 @@
     "section": "gallery/fantasy",
     "status": "selected",
     "approved_by": "Ina 2026-12-10 (logo composite and website selection)"
+  },
+  {
+    "source": "02 Projects/Social Media/Daily Post/03 Production/Images/2026-12-09 - General Illustrations - Ardira, Ning Ayu, Anego Ina/2026-12-09-DailyPost-HD2D-Ardira-01-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/gallery/character/daily-post-2026-12-09-ardira-01.webp",
+    "section": "gallery/character",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-11 (website selection)"
+  },
+  {
+    "source": "02 Projects/Social Media/Daily Post/03 Production/Images/2026-12-09 - General Illustrations - Ardira, Ning Ayu, Anego Ina/2026-12-09-DailyPost-HD2D-NingAyu-02-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/gallery/character/daily-post-2026-12-09-ningayu-02.webp",
+    "section": "gallery/character",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-11 (website selection)"
+  },
+  {
+    "source": "02 Projects/Social Media/Daily Post/03 Production/Images/2026-12-09 - General Illustrations - Ardira, Ning Ayu, Anego Ina/2026-12-09-DailyPost-HD2D-AnegoIna-03-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/gallery/character/daily-post-2026-12-09-ina-03.webp",
+    "section": "gallery/character",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-11 (website selection)"
+  },
+  {
+    "source": "02 Projects/Social Media/Daily Post/03 Production/Images/2026-12-10 - Professional Photography - Elodie, Yanyan, BannyW/2026-12-10-DailyPost-ArchFashion-BannyW-03-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/gallery/archfashion/daily-post-2026-12-10-bannyw-03.webp",
+    "section": "gallery/archfashion",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-11 (website selection)"
+  },
+  {
+    "source": "02 Projects/Social Media/Daily Post/03 Production/Images/2026-12-10 - Professional Photography - Elodie, Yanyan, BannyW/2026-12-10-DailyPost-ArchFashion-Elodie-01-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/gallery/archfashion/daily-post-2026-12-10-elodie-01.webp",
+    "section": "gallery/archfashion",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-11 (website selection)"
+  },
+  {
+    "source": "02 Projects/Social Media/Daily Post/03 Production/Images/2026-12-10 - Professional Photography - Elodie, Yanyan, BannyW/2026-12-10-DailyPost-ArchFashion-Yanyan-02-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/gallery/archfashion/daily-post-2026-12-10-yanyan-02.webp",
+    "section": "gallery/archfashion",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-11 (website selection)"
+  },
+  {
+    "source": "02 Projects/Social Media/Daily Post/03 Production/Images/2026-12-11 - Chibi Cute Slice-of-Life - Ardira, Ning Ayu, Anego Ina/2026-12-11-DailyPost-Chibi-Ardira-01-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/gallery/daily/daily-post-2026-12-11-ardira-01.webp",
+    "section": "gallery/daily",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-11 (website selection)"
+  },
+  {
+    "source": "02 Projects/Social Media/Daily Post/03 Production/Images/2026-12-11 - Chibi Cute Slice-of-Life - Ardira, Ning Ayu, Anego Ina/2026-12-11-DailyPost-Chibi-Ina-03-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/gallery/daily/daily-post-2026-12-11-ina-03.webp",
+    "section": "gallery/daily",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-11 (website selection)"
+  },
+  {
+    "source": "02 Projects/Social Media/Daily Post/03 Production/Images/2026-12-11 - Chibi Cute Slice-of-Life - Ardira, Ning Ayu, Anego Ina/2026-12-11-DailyPost-Chibi-NingAyu-02-LogoOverlay-v01.png",
+    "source_version": "v01",
+    "web": "assets/img/gallery/daily/daily-post-2026-12-11-ningayu-02.webp",
+    "section": "gallery/daily",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-11 (website selection)"
+  },
+  {
+    "source": "02 Projects/Social Media/Videos Post/06 Final/CatBlob16_Ina-NingAyu.mp4",
+    "source_version": null,
+    "web": "youtube:3TWmLcTEjwQ",
+    "section": "watch/clips",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-11 (clip selection, copy and website update)"
+  },
+  {
+    "source": "02 Projects/Social Media/Videos Post/06 Final/CatBlob17_Ina-Yanyan.mp4",
+    "source_version": null,
+    "web": "youtube:rot-ZLQ1tAg",
+    "section": "watch/clips",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-11 (clip selection, copy and website update)"
+  },
+  {
+    "source": "02 Projects/Social Media/Videos Post/06 Final/CatBlob18_Ina-Ardira.mp4",
+    "source_version": null,
+    "web": "youtube:7KsYVQh3ISo",
+    "section": "watch/clips",
+    "status": "selected",
+    "approved_by": "Ina 2026-12-11 (clip selection, copy and website update)"
   }
 ]

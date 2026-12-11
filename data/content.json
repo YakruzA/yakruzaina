@@ -175,6 +175,16 @@
   ],
   "vlog": [
     {
+      "id": "b5wPeA6oz_c",
+      "ep": 40,
+      "title": "Banny Salah Tingkah Pas Dipuji Ina 🎙️",
+      "members": [
+        "Ina",
+        "BannyW"
+      ],
+      "date": "2026-12-10"
+    },
+    {
       "id": "L99luv-Ouz0",
       "ep": 39,
       "title": "Hadiah dari Yanyan Bikin Ina Syok 😱",
@@ -4162,6 +4172,114 @@
       ],
       "group": "Gratitude",
       "checked": "Claude 2026-12-03 (visual, unchanged)"
+    },
+    {
+      "cat": "character",
+      "src": "character/daily-post-2026-12-09-ardira-01",
+      "w": 1672,
+      "h": 941,
+      "title": "HD-2D Diorama — Ardira",
+      "members": [
+        "Ardira"
+      ],
+      "group": "HD-2D Orthogonal Diorama",
+      "checked": "Codex 2026-12-11 (visual and owning QC)"
+    },
+    {
+      "cat": "character",
+      "src": "character/daily-post-2026-12-09-ningayu-02",
+      "w": 1672,
+      "h": 941,
+      "title": "HD-2D Diorama — Ning Ayu",
+      "members": [
+        "NingAyu"
+      ],
+      "group": "HD-2D Orthogonal Diorama",
+      "checked": "Codex 2026-12-11 (visual and owning QC)"
+    },
+    {
+      "cat": "character",
+      "src": "character/daily-post-2026-12-09-ina-03",
+      "w": 1672,
+      "h": 941,
+      "title": "HD-2D Diorama — Anego Ina",
+      "members": [
+        "Ina"
+      ],
+      "group": "HD-2D Orthogonal Diorama",
+      "checked": "Codex 2026-12-11 (visual and owning QC)"
+    },
+    {
+      "cat": "archfashion",
+      "src": "archfashion/daily-post-2026-12-10-bannyw-03",
+      "w": 1672,
+      "h": 941,
+      "title": "Architecture and Fashion — BannyW",
+      "members": [
+        "BannyW"
+      ],
+      "group": "Architecture and Fashion",
+      "checked": "Codex 2026-12-11 (visual and owning QC)"
+    },
+    {
+      "cat": "archfashion",
+      "src": "archfashion/daily-post-2026-12-10-elodie-01",
+      "w": 1672,
+      "h": 941,
+      "title": "Architecture and Fashion — Elodie",
+      "members": [
+        "Elodie"
+      ],
+      "group": "Architecture and Fashion",
+      "checked": "Codex 2026-12-11 (visual and owning QC)"
+    },
+    {
+      "cat": "archfashion",
+      "src": "archfashion/daily-post-2026-12-10-yanyan-02",
+      "w": 1672,
+      "h": 941,
+      "title": "Architecture and Fashion — Yanyan",
+      "members": [
+        "Yanyan"
+      ],
+      "group": "Architecture and Fashion",
+      "checked": "Codex 2026-12-11 (visual and owning QC)"
+    },
+    {
+      "cat": "daily",
+      "src": "daily/daily-post-2026-12-11-ardira-01",
+      "w": 1254,
+      "h": 1254,
+      "title": "Chibi in Places — Ardira",
+      "members": [
+        "Ardira"
+      ],
+      "group": "Chibi in Places",
+      "checked": "Codex 2026-12-11 (visual and owning QC)"
+    },
+    {
+      "cat": "daily",
+      "src": "daily/daily-post-2026-12-11-ina-03",
+      "w": 1254,
+      "h": 1254,
+      "title": "Chibi in Places — Anego Ina",
+      "members": [
+        "Ina"
+      ],
+      "group": "Chibi in Places",
+      "checked": "Codex 2026-12-11 (visual and owning QC)"
+    },
+    {
+      "cat": "daily",
+      "src": "daily/daily-post-2026-12-11-ningayu-02",
+      "w": 1254,
+      "h": 1254,
+      "title": "Chibi in Places — Ning Ayu",
+      "members": [
+        "NingAyu"
+      ],
+      "group": "Chibi in Places",
+      "checked": "Codex 2026-12-11 (visual and owning QC)"
     }
   ],
   "spotify": [
@@ -4310,6 +4428,48 @@
     }
   ],
   "clips": [
+    {
+      "id": "7KsYVQh3ISo",
+      "title": "CatBlob 18",
+      "member": "Anego Ina & Ardira",
+      "members": [
+        "Ina",
+        "Ardira"
+      ],
+      "friends": [],
+      "style": "Motion",
+      "ratio": "9x16",
+      "date": "2026-12-11",
+      "source": "02 Projects/Social Media/Videos Post/06 Final/CatBlob18_Ina-Ardira.mp4"
+    },
+    {
+      "id": "rot-ZLQ1tAg",
+      "title": "CatBlob 17",
+      "member": "Anego Ina & Yanyan",
+      "members": [
+        "Ina",
+        "Yanyan"
+      ],
+      "friends": [],
+      "style": "Motion",
+      "ratio": "9x16",
+      "date": "2026-12-11",
+      "source": "02 Projects/Social Media/Videos Post/06 Final/CatBlob17_Ina-Yanyan.mp4"
+    },
+    {
+      "id": "3TWmLcTEjwQ",
+      "title": "CatBlob 16",
+      "member": "Anego Ina & Ning Ayu",
+      "members": [
+        "Ina",
+        "NingAyu"
+      ],
+      "friends": [],
+      "style": "Motion",
+      "ratio": "9x16",
+      "date": "2026-12-11",
+      "source": "02 Projects/Social Media/Videos Post/06 Final/CatBlob16_Ina-NingAyu.mp4"
+    },
     {
       "id": "XF_t7hQcYho",
       "title": "CatBlob 10",
